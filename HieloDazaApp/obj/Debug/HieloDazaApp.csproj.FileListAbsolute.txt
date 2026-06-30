@@ -1,0 +1,13 @@
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\bin\Debug\HieloDazaApp.exe.config
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\bin\Debug\HieloDazaApp.exe
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\bin\Debug\HieloDazaApp.pdb
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.csproj.AssemblyReference.cache
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.FrmPrincipal.resources
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.Properties.Resources.resources
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.csproj.GenerateResource.cache
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.csproj.CoreCompileInputs.cache
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.exe
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.pdb
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.exe.config
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.FrmClientes.resources
+D:\Venta de Hielos2026\HieloDazaApp\HieloDazaApp\obj\Debug\HieloDazaApp.FrmInicio.resources
